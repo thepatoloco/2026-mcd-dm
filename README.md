@@ -10,3 +10,4 @@ Este es el repositorio para la materia de DM de la MCD, UANL. Que imparte el pro
 
 - [Tarea 1](Tarea1.ipynb)
 - [Tarea 2](Tarea2.ipynb)
+- [Tarea 3](Tarea3.ipynb)
